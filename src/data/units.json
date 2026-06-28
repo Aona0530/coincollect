@@ -1,0 +1,28 @@
+{
+  "archer": {
+    "name": "弓兵",
+    "baseCost": 5,
+    "costMul": 1.12,
+    "range": 7,
+    "fireRate": 1,
+    "damage": 5
+  },
+  "spearman": {
+    "name": "槍兵",
+    "baseCost": 15,
+    "costMul": 1.12,
+    "range": 1.8,
+    "fireRate": 1.2,
+    "damage": 8
+  },
+  "captain": {
+    "name": "射手長",
+    "baseCost": 50,
+    "costMul": 1.15,
+    "buffAtkSpeed": 0.1,
+    "unlockPhase": 3,
+    "range": 8,
+    "fireRate": 1.1,
+    "damage": 6
+  }
+}

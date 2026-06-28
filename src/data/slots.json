@@ -1,0 +1,12 @@
+[
+  { "slotId": "slot_1", "pos": [-3.6, 3.2], "unlockPhase": 1, "allowedTurret": "woodTurret" },
+  { "slotId": "slot_2", "pos": [3.6, 3.2], "unlockPhase": 1, "allowedTurret": "woodTurret" },
+  { "slotId": "slot_3", "pos": [-3.8, 1.2], "unlockPhase": 2, "allowedTurret": "woodTurret" },
+  { "slotId": "slot_4", "pos": [3.8, 1.2], "unlockPhase": 2, "allowedTurret": "woodTurret" },
+  { "slotId": "slot_5", "pos": [-2.2, -0.6], "unlockPhase": 3, "allowedTurret": "stoneTurret" },
+  { "slotId": "slot_6", "pos": [2.2, -0.6], "unlockPhase": 3, "allowedTurret": "stoneTurret" },
+  { "slotId": "slot_7", "pos": [0, 0.4], "unlockPhase": 3, "allowedTurret": "stoneTurret" },
+  { "slotId": "slot_8", "pos": [-4.2, -2.2], "unlockPhase": 4, "allowedTurret": "magicTurret" },
+  { "slotId": "slot_9", "pos": [4.2, -2.2], "unlockPhase": 4, "allowedTurret": "magicTurret" },
+  { "slotId": "slot_10", "pos": [0, -2.6], "unlockPhase": 4, "allowedTurret": "magicTurret" }
+]

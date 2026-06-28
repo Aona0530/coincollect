@@ -1,0 +1,6 @@
+[
+  { "id": "archer_speed", "name": "弓兵 攻撃速度 +10%", "baseCost": 30, "costMul": 3, "icon": "🏹" },
+  { "id": "archer_damage", "name": "弓兵 ダメージ +10%", "baseCost": 30, "costMul": 3, "icon": "💥" },
+  { "id": "turret_range", "name": "タレット 射程 +20%", "baseCost": 40, "costMul": 3, "icon": "🎯" },
+  { "id": "base_hp", "name": "拠点 耐久 +500", "baseCost": 100, "costMul": 2.5, "icon": "🛡️" }
+]

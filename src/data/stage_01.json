@@ -1,0 +1,38 @@
+{
+  "intervalSec": 10,
+  "baseHP": 200,
+  "totalWaves": 5,
+  "waves": [
+    {
+      "wave": 1,
+      "spawnInterval": 0.6,
+      "groups": [{ "type": "minion", "count": 5, "hp": 10, "coin": [1, 2] }]
+    },
+    {
+      "wave": 2,
+      "spawnInterval": 0.5,
+      "groups": [{ "type": "minion", "count": 10, "hp": 15, "coin": [1, 3] }]
+    },
+    {
+      "wave": 3,
+      "spawnInterval": 0.6,
+      "groups": [
+        { "type": "shield", "count": 5, "hp": 40, "coin": [8, 10] },
+        { "type": "minion", "count": 5, "hp": 15, "coin": [2, 2] }
+      ]
+    },
+    {
+      "wave": 4,
+      "spawnInterval": 0.3,
+      "groups": [{ "type": "rush", "count": 20, "hp": 8, "coin": [1, 1] }]
+    },
+    {
+      "wave": 5,
+      "spawnInterval": 0.7,
+      "groups": [
+        { "type": "boss", "count": 1, "hp": 300, "coin": [100, 100] },
+        { "type": "minion", "count": 10, "hp": 15, "coin": [2, 2] }
+      ]
+    }
+  ]
+}

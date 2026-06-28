@@ -1,0 +1,26 @@
+{
+  "woodTurret": {
+    "name": "木の弓台",
+    "cost": 20,
+    "fireRate": 1.4,
+    "damage": 7,
+    "range": 8,
+    "unlockPhase": 1
+  },
+  "stoneTurret": {
+    "name": "石の弓台",
+    "cost": 200,
+    "fireRate": 1.8,
+    "damage": 12,
+    "range": 9,
+    "unlockPhase": 3
+  },
+  "magicTurret": {
+    "name": "魔法砲台",
+    "cost": 2000,
+    "fireRate": 0.7,
+    "damage": 40,
+    "range": 10,
+    "unlockPhase": 4
+  }
+}

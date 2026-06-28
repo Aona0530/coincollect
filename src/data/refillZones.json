@@ -1,0 +1,5 @@
+[
+  { "zoneId": "zone_archer", "unitId": "archer", "pos": [-1.8, 8.2], "unlockPhase": 1 },
+  { "zoneId": "zone_spearman", "unitId": "spearman", "pos": [1.8, 8.2], "unlockPhase": 1 },
+  { "zoneId": "zone_captain", "unitId": "captain", "pos": [0, 9.4], "unlockPhase": 3 }
+]
